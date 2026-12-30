@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/midnight_plum"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✨"
+            android:textSize="50sp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create Account"
+            android:textColor="@color/champagne_gold"
+            android:textSize="30sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start building better habits today"
+            android:textColor="@color/muted_lavender"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="30dp"/>
+
+        <EditText
+            android:id="@+id/etSignupName"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Full name"
+            android:inputType="textPersonName"
+            android:singleLine="true"
+            android:padding="16dp"
+            android:textColor="@color/warm_white"
+            android:textColorHint="@color/muted_lavender"
+            android:background="@drawable/habit_card"/>
+
+        <EditText
+            android:id="@+id/etSignupEmail"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Email address"
+            android:inputType="textEmailAddress"
+            android:singleLine="true"
+            android:padding="16dp"
+            android:layout_marginTop="14dp"
+            android:textColor="@color/warm_white"
+            android:textColorHint="@color/muted_lavender"
+            android:background="@drawable/habit_card"/>
+
+        <EditText
+            android:id="@+id/etSignupPassword"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Password (minimum 6 characters)"
+            android:inputType="textPassword"
+            android:singleLine="true"
+            android:padding="16dp"
+            android:layout_marginTop="14dp"
+            android:textColor="@color/warm_white"
+            android:textColorHint="@color/muted_lavender"
+            android:background="@drawable/habit_card"/>
+
+        <EditText
+            android:id="@+id/etSignupConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Confirm password"
+            android:inputType="textPassword"
+            android:singleLine="true"
+            android:padding="16dp"
+            android:layout_marginTop="14dp"
+            android:textColor="@color/warm_white"
+            android:textColorHint="@color/muted_lavender"
+            android:background="@drawable/habit_card"/>
+
+        <Button
+            android:id="@+id/btnSignup"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Create Account"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/midnight_plum"
+            android:backgroundTint="@color/champagne_gold"
+            android:layout_marginTop="26dp"/>
+
+        <TextView
+            android:id="@+id/tvGoLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already have an account? Login"
+            android:textColor="@color/champagne_gold"
+            android:textSize="14sp"
+            android:padding="16dp"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

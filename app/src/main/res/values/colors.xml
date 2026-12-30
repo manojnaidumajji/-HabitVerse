@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="midnight_plum">#211526</color>
+    <color name="rich_plum">#322338</color>
+    <color name="deep_plum">#291C30</color>
+
+    <color name="champagne_gold">#E5C58A</color>
+    <color name="soft_gold">#CDAE78</color>
+
+    <color name="dusty_rose">#C58F9D</color>
+
+    <color name="warm_white">#FFF8F0</color>
+    <color name="muted_lavender">#B9A9BC</color>
+
+    <color name="success_green">#91B99A</color>
+    <color name="pure_black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

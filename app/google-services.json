@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "710049564253",
+    "project_id": "habitverse-e42f7",
+    "storage_bucket": "habitverse-e42f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710049564253:android:bd4ccf69c23322a5842fb4",
+        "android_client_info": {
+          "package_name": "com.example.habitverse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3P1XQx3iv3adiaQccnOlp10MqQ-YJ57M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
